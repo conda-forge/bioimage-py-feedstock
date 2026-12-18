@@ -1,5 +1,5 @@
 context:
-  version: "0.2.2"
+  version: "0.3.0"
   python_min: "3.11"
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/computational-cell-analytics/bioimage-py/archive/refs/tags/${{ version }}.tar.gz
-  sha256: 6220072efc6ffb6f5c266a2320773779ebb6c7a2f94170cbb61c503059be3f3a
+  sha256: 508129b65c63a0ea41589e2d2e1c3d36162069503fdee32374d167a420654d59
 
 build:
   noarch: python
@@ -24,12 +24,14 @@ requirements:
     - python >=${{ python_min }}
     - numpy
     - pandas
+    - pyarrow
+    - scipy
     - scikit-image >=0.20
     - cloudpickle
     - tqdm
     - tomli-w
     - threadpoolctl
-    - bioimage-cpp
+    - bioimage-cpp >=0.10
     - zarr >=3
     - z5py >=3
 
