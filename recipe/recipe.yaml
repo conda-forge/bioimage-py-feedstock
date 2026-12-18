@@ -24,12 +24,14 @@ requirements:
     - python >=${{ python_min }}
     - numpy
     - pandas
+    - pyarrow
+    - scipy
     - scikit-image >=0.20
     - cloudpickle
     - tqdm
     - tomli-w
     - threadpoolctl
-    - bioimage-cpp
+    - bioimage-cpp >=0.10
     - zarr >=3
     - z5py >=3
 
