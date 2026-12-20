@@ -1,5 +1,5 @@
 context:
-  version: "0.3.0"
+  version: "0.4.0"
   python_min: "3.11"
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/computational-cell-analytics/bioimage-py/archive/refs/tags/${{ version }}.tar.gz
-  sha256: 508129b65c63a0ea41589e2d2e1c3d36162069503fdee32374d167a420654d59
+  sha256: 7d80fd123176f5fc81470c8aab11d6916c3085c658511ad51628b9f5004d1c73
 
 build:
   noarch: python
